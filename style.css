@@ -1,0 +1,681 @@
+/* ========================= */
+/* Reset */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#0f0f0f;
+
+    color:white;
+
+    overflow:hidden;
+
+}
+
+/* ========================= */
+/* Background Glow */
+/* ========================= */
+
+.background-glow{
+
+    position:fixed;
+
+    width:500px;
+
+    height:500px;
+
+    border-radius:50%;
+
+    background:#ff5fa240;
+
+    filter:blur(180px);
+
+    top:-180px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    z-index:-1;
+
+}
+
+/* ========================= */
+/* Screens */
+/* ========================= */
+
+.screen{
+
+    position:absolute;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+    overflow-y:auto;
+
+    padding:25px;
+
+    box-sizing:border-box;
+
+}
+
+.screen.active{
+
+    display:flex;
+
+}
+
+/* ========================= */
+/* Card */
+/* ========================= */
+
+.card{
+
+    width:100%;
+
+    max-width:420px;
+
+    background:#1b1b1b;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 0 35px rgba(255,95,162,.25);
+
+}
+
+/* ========================= */
+/* Titles */
+/* ========================= */
+
+.title{
+
+    margin-bottom:30px;
+
+    font-size:30px;
+
+}
+
+h2{
+
+    margin-top:10px;
+
+    margin-bottom:12px;
+
+}
+
+h3{
+
+    margin-top:25px;
+
+    margin-bottom:30px;
+
+}
+
+p{
+
+    color:#d0d0d0;
+
+    line-height:1.7;
+
+}
+
+/* ========================= */
+/* Typing Text */
+/* ========================= */
+
+.typing{
+
+    min-height:190px;
+
+    text-align:left;
+
+    white-space:pre-line;
+
+    line-height:2;
+
+    color:#98ff98;
+
+    font-family:"JetBrains Mono",monospace;
+
+}
+
+/* ========================= */
+/* Buttons */
+/* ========================= */
+
+button{
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff5fa2;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+button:hover{
+
+    transform:scale(1.07);
+
+    box-shadow:0 0 18px #ff5fa2;
+
+}
+
+/* Continue Button */
+
+#continueBtn{
+
+    display:none;
+
+    margin-top:30px;
+
+}
+
+/* ========================= */
+/* Cat */
+/* ========================= */
+
+.cat{
+
+    font-size:75px;
+
+    margin-bottom:15px;
+
+    animation:bounce 2s infinite;
+
+}
+
+@keyframes bounce{
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+}
+
+/* ========================= */
+/* Button Area */
+/* ========================= */
+
+.button-area{
+
+    position:relative;
+
+    width:100%;
+
+    height:150px;
+
+    margin-top:20px;
+
+}
+
+/* I'm Shweta */
+
+#shwetaBtn{
+
+    position:absolute;
+
+    left:50%;
+
+    top:15px;
+
+    transform:translateX(-50%);
+
+}
+
+/* Potato */
+
+#potatoBtn{
+
+    position:absolute;
+
+    left:50%;
+
+    top:80px;
+
+    transform:translateX(-50%);
+
+    transition:.25s;
+
+}
+
+/* ========================= */
+/* Mobile */
+/* ========================= */
+
+@media(max-width:500px){
+
+    .card{
+
+        padding:28px;
+
+    }
+
+    .title{
+
+        font-size:25px;
+
+    }
+
+}
+/* ========================= */
+/* Screen 3 - Gift Box */
+/* ========================= */
+
+#giftBox{
+
+    font-size:100px;
+
+    cursor:pointer;
+
+    margin:35px 0;
+
+    transition:.35s;
+
+    user-select:none;
+
+}
+
+#giftBox:hover{
+
+    transform:scale(1.15) rotate(-8deg);
+
+}
+
+#giftContent{
+
+    display:none;
+
+    animation:fadeIn .5s ease;
+
+}
+
+#giftContent h3{
+
+    margin-bottom:15px;
+
+}
+
+#giftContent p{
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+#nextGift{
+
+    display:inline-block;
+
+}
+
+/* ========================= */
+/* Fade Animation */
+/* ========================= */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+/* ========================= */
+/* Screen 4 - Cake Ceremony */
+/* ========================= */
+
+#cakeArea{
+
+    margin:35px 0;
+
+}
+
+.candles{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+    margin-bottom:15px;
+
+}
+
+.candle{
+
+    font-size:42px;
+
+    cursor:pointer;
+
+    user-select:none;
+
+    transition:.3s;
+
+}
+
+.candle:hover{
+
+    transform:translateY(-6px) scale(1.08);
+
+}
+
+#cake{
+
+    font-size:110px;
+
+    animation:cakeBounce 2s infinite;
+
+}
+
+#cakeMessage{
+
+    margin-top:20px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+#cakeContinue{
+
+    display:none;
+
+    margin-top:30px;
+
+}
+
+@keyframes cakeBounce{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Mobile */
+
+@media(max-width:500px){
+
+    .candle{
+
+        font-size:36px;
+
+    }
+
+    #cake{
+
+        font-size:90px;
+
+    }
+
+}
+/* ========================= */
+/* Screen 5 - Letter */
+/* ========================= */
+
+#envelope{
+
+    font-size:100px;
+
+    margin:25px 0;
+
+    animation:floatEnvelope 2s ease-in-out infinite;
+
+}
+
+@keyframes floatEnvelope{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+#openLetter{
+
+    margin-top:25px;
+
+}
+
+#letterBox{
+
+    display:none;
+
+    margin-top:30px;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    background:#292929;
+
+    text-align:left;
+
+    animation:fadeIn .5s ease;
+
+    max-height:60vh;
+
+    overflow-y:auto;
+
+}
+
+#letterText{
+
+    white-space:pre-line;
+
+    line-height:1.9;
+
+    font-size:17px;
+
+}
+
+#letterContinue{
+
+    display:none;
+
+    margin-top:25px;
+
+}
+
+@media(max-width:500px){
+
+    #letterText{
+
+        font-size:16px;
+
+    }
+
+}
+/* ========================= */
+/* Screen 6 - Memory Wall */
+/* ========================= */
+
+.memoryQuote{
+
+    margin-top:15px;
+
+    margin-bottom:30px;
+
+    color:#d8d8d8;
+
+    font-style:italic;
+
+}
+
+.memoryGrid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    margin-bottom:35px;
+
+}
+
+.memoryPhoto{
+
+    width:100%;
+
+    aspect-ratio:1/1;
+
+    object-fit:cover;
+
+    border:8px solid white;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.35);
+
+}
+
+.memoryPhoto:hover{
+
+    transform:scale(1.05) rotate(-2deg);
+
+}
+
+.finalMessage{
+
+    border-top:1px solid rgba(255,255,255,.15);
+
+    padding-top:25px;
+
+}
+
+.finalMessage h3{
+
+    margin-bottom:15px;
+
+}
+
+.finalMessage p{
+
+    line-height:1.8;
+
+}
+
+/* ========================= */
+/* Image Popup */
+/* ========================= */
+
+#imageViewer{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.88);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+    padding:20px;
+
+}
+
+#imageViewer img{
+
+    max-width:95%;
+
+    max-height:90%;
+
+    border-radius:18px;
+
+    box-shadow:0 0 35px rgba(255,255,255,.15);
+
+}
+
+/* Mobile */
+
+@media(max-width:500px){
+
+    .memoryGrid{
+
+        gap:12px;
+
+    }
+
+}
